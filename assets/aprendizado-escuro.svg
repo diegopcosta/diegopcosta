@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="494" height="368" viewBox="0 0 494 368" role="img" aria-labelledby="title description">
+  <title id="title">aprendizado.ts</title>
+  <desc id="description">Foco em desenvolvimento back-end. Stack: JavaScript, TypeScript e Node.js. Praticando APIs REST e integração com bancos de dados. Explorando Ruby on Rails. Disponível para oportunidades.</desc>
+  <path d="M15 1H479L493 15V353L479 367H15L1 353V15Z" fill="#091923" stroke="#21627C"/>
+  <path d="M1 39V15L15 1H97 M397 367H479L493 353V329" fill="none" stroke="#62DEEF" stroke-width="2"/>
+  <rect x="22" y="21" width="6" height="6" fill="#FFD29A"/>
+  <text x="39" y="29" fill="#62DEEF" font-family="monospace" font-size="16">aprendizado.ts</text>
+  <path d="M22 44H472" stroke="#21627C"/>
+  <g font-family="monospace" font-size="17" xml:space="preserve">
+    <text x="22" y="77"><tspan fill="#AECBFF">const</tspan><tspan fill="#CCD9E1"> estudoAtual </tspan><tspan fill="#CCD9E1">= {</tspan></text>
+    <text x="22" y="101"><tspan fill="#62DEEF">  foco</tspan><tspan fill="#CCD9E1">: </tspan><tspan fill="#FFD29A">&quot;Desenvolvimento back-end&quot;</tspan><tspan fill="#CCD9E1">,</tspan></text>
+    <text x="22" y="125"><tspan fill="#62DEEF">  stack</tspan><tspan fill="#CCD9E1">: [</tspan></text>
+    <text x="22" y="149"><tspan fill="#FFD29A">    &quot;JavaScript&quot;, &quot;TypeScript&quot;, &quot;Node.js&quot;</tspan><tspan fill="#CCD9E1">,</tspan></text>
+    <text x="22" y="173"><tspan fill="#CCD9E1">  ],</tspan></text>
+    <text x="22" y="197"><tspan fill="#62DEEF">  praticando</tspan><tspan fill="#CCD9E1">: [</tspan></text>
+    <text x="22" y="221"><tspan fill="#FFD29A">    &quot;APIs REST&quot;</tspan><tspan fill="#CCD9E1">,</tspan></text>
+    <text x="22" y="245"><tspan fill="#FFD29A">    &quot;Integração com bancos de dados&quot;</tspan><tspan fill="#CCD9E1">,</tspan></text>
+    <text x="22" y="269"><tspan fill="#CCD9E1">  ],</tspan></text>
+    <text x="22" y="293"><tspan fill="#62DEEF">  explorando</tspan><tspan fill="#CCD9E1">: </tspan><tspan fill="#FFD29A">&quot;Ruby on Rails&quot;</tspan><tspan fill="#CCD9E1">,</tspan></text>
+    <text x="22" y="317"><tspan fill="#62DEEF">  disponível</tspan><tspan fill="#CCD9E1">: </tspan><tspan fill="#7EE787">true</tspan><tspan fill="#CCD9E1">,</tspan></text>
+    <text x="22" y="341"><tspan fill="#CCD9E1">};</tspan></text>
+  </g>
+</svg>
