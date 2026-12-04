@@ -12,7 +12,13 @@
   <a href="https://www.linkedin.com/in/diegodepcosta/">LinkedIn ↗</a>
 </p>
 
-<p align="center"><em>“That’s what I do. I fix stuff.”</em> — Tony Stark</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/homenagem-tony-stark-escuro.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/homenagem-tony-stark-claro.svg">
+    <img src="assets/homenagem-tony-stark-escuro.svg" width="91%" alt="“That’s what I do. I fix stuff.” — Tony Stark">
+  </picture>
+</p>
 
 
 <h2>
@@ -35,6 +41,11 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/aprendizado-escuro.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/aprendizado-claro.svg">
   <img src="assets/aprendizado-escuro.svg" width="100%" alt="Foco em desenvolvimento back-end. Stack: JavaScript, TypeScript e Node.js. Praticando APIs REST e integração com bancos de dados. Explorando Ruby on Rails. Disponível para oportunidades.">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/aprendizado-carga-escuro.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/aprendizado-carga-claro.svg">
+  <img src="assets/aprendizado-carga-escuro.svg" width="100%" alt="Aprendizado contínuo">
 </picture>
 </td>
 </tr>
