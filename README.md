@@ -15,7 +15,13 @@
 <p align="center"><em>“That’s what I do. I fix stuff.”</em> — Tony Stark</p>
 
 
-## Sobre mim
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-sobre-mim-escuro.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/titulo-sobre-mim-claro.svg">
+    <img src="assets/titulo-sobre-mim-escuro.svg" width="100%" alt="Sobre mim">
+  </picture>
+</h2>
 
 <table>
 <tr>
@@ -35,7 +41,13 @@
 </table>
 
 
-## Tecnologias
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-tecnologias-escuro.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/titulo-tecnologias-claro.svg">
+    <img src="assets/titulo-tecnologias-escuro.svg" width="100%" alt="Tecnologias">
+  </picture>
+</h2>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/tecnologias-escuro.svg">
