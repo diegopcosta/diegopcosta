@@ -1,10 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="494" height="368" viewBox="0 0 494 368" role="img" aria-labelledby="title description">
   <title id="title">aprendizado.ts</title>
   <desc id="description">Foco em desenvolvimento back-end. Stack: JavaScript, TypeScript e Node.js. Praticando APIs REST e integração com bancos de dados. Explorando Ruby on Rails. Disponível para oportunidades.</desc>
+<style>
+  .rotulo { animation: cintilar 5.15s steps(1, end) infinite; }
+  @keyframes cintilar {
+    2.91262%, 100% { opacity: 1; transform: none; }
+    0% { opacity: .68; transform: translateX(1.25px); }
+    1.55340% { opacity: .9; transform: translateX(-.8px); }
+  }
+  @media (prefers-reduced-motion: reduce) { .rotulo { animation: none; } }
+</style>
   <path d="M15 1H479L493 15V353L479 367H15L1 353V15Z" fill="#EFF8FC" stroke="#87BACB"/>
   <path d="M1 39V15L15 1H97 M397 367H479L493 353V329" fill="none" stroke="#00677B" stroke-width="2"/>
   <rect x="22" y="21" width="6" height="6" fill="#7B410B"/>
-  <text x="39" y="29" fill="#00677B" font-family="monospace" font-size="16">aprendizado.ts</text>
+  <text class="rotulo" x="39" y="29" fill="#00677B" font-family="monospace" font-size="16">aprendizado.ts</text>
   <path d="M22 44H472" stroke="#87BACB"/>
   <g font-family="monospace" font-size="17" xml:space="preserve">
     <text x="22" y="77"><tspan fill="#234C9B">const</tspan><tspan fill="#173644"> estudoAtual </tspan><tspan fill="#173644">= {</tspan></text>
