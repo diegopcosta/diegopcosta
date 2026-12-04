@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="162" height="32" viewBox="0 0 162 32" aria-hidden="true">
+
+  <style>
+    .pulso {
+      opacity: 0;
+      animation: percorrer-linha 4s linear infinite;
+    }
+    @keyframes percorrer-linha {
+      0% { stroke-dashoffset: 15; opacity: 1; }
+      25% { stroke-dashoffset: -100; opacity: 1; }
+      25.001%, 100% { stroke-dashoffset: -100; opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulso { animation: none; }
+    }
+  </style>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 16H104L113 12H155" stroke="#87BACB"/>
+    <path d="M5 16H32" stroke="#006D82" opacity=".7"/>
+    <path d="M139 12H155" stroke="#006D82" opacity=".45"/>
+    <path class="pulso" d="M155 12H113L104 16H4" pathLength="100" stroke="#006D82" stroke-width="1.8" stroke-linecap="butt" stroke-dasharray="15 120" stroke-dashoffset="15" opacity="0"/>
+  </g>
+</svg>
