@@ -20,9 +20,10 @@ Curso Engenharia de Software e estou fazendo a transição da área tributária 
 
 ## Tecnologias
 
-**Back-end** · JavaScript, TypeScript, Node.js e APIs REST  
-**Dados** · SQL, PostgreSQL e MySQL  
-**Ferramentas** · Git, GitHub e Docker  
-**Em estudo** · Ruby e Ruby on Rails
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tecnologias-escuro.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tecnologias-claro.svg">
+  <img src="assets/tecnologias-escuro.svg" width="100%" alt="JavaScript, TypeScript, Node.js, PostgreSQL, MySQL, Git, GitHub, Docker, APIs REST e SQL. Em estudo: Ruby e Ruby on Rails.">
+</picture>
 
 
