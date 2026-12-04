@@ -8,8 +8,26 @@
 </p>
 
 <p align="center">
-  <strong>Fortaleza, CE</strong> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/diegodepcosta/">LinkedIn ↗</a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pulso-contato-esquerda-escuro.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/pulso-contato-esquerda-claro.svg">
+    <img src="assets/pulso-contato-esquerda-escuro.svg" width="24%" alt="">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/localizacao-escuro.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/localizacao-claro.svg">
+    <img src="assets/localizacao-escuro.svg" width="22%" alt="Fortaleza, CE">
+  </picture>&nbsp;
+  <a href="https://www.linkedin.com/in/diegodepcosta/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-escuro.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/linkedin-claro.svg">
+    <img src="assets/linkedin-escuro.svg" width="17.25%" alt="LinkedIn de Diego de Paula Costa">
+  </picture></a>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pulso-contato-direita-escuro.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/pulso-contato-direita-claro.svg">
+    <img src="assets/pulso-contato-direita-escuro.svg" width="24%" alt="">
+  </picture>
 </p>
 
 <p align="center">
