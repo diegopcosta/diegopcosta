@@ -1,21 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" aria-labelledby="title description" role="img">
   <title id="title">Diego de Paula Costa</title>
-  <desc id="description">Engenharia de Software e desenvolvimento back-end, com painel em ciano e anéis concêntricos.</desc>
+  <desc id="description">Desenvolvimento Full Stack. Engenharia de Software e Ciências Contábeis.</desc>
+  <style>
+    .orbit, .orbit-inner {
+      transform-origin: 0 0;
+      animation: orbit 10000ms linear infinite;
+    }
+    .orbit-inner { animation-direction: reverse; }
+    @keyframes orbit { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      .orbit, .orbit-inner { animation: none; }
+    }
+  </style>
   <path d="M19 1H861L879 19V241L861 259H19L1 241V19Z" fill="#EFF8FC" stroke="#87BACB" />
   <path d="M33 26H510L527 43H578 M33 232H422L439 215H578" fill="none" stroke="#87BACB" />
   <path d="M30 26H98 M30 232H98 M792 26H843L852 35 M792 232H843L852 223" fill="none" stroke="#006D82" stroke-width="2" />
   <rect x="40" y="62" width="6" height="6" fill="#8A4A09" />
-  <text x="56" y="70" fill="#006D82" font-family="monospace" font-size="16" letter-spacing="2">DESENVOLVIMENTO BACK-END</text>
+  <text x="56" y="70" fill="#006D82" font-family="monospace" font-size="16" letter-spacing="2">DESENVOLVIMENTO FULL STACK</text>
   <text x="38" y="131" fill="#112D3D" font-family="sans-serif" font-size="50" font-weight="700">Diego de Paula Costa</text>
-  <text x="42" y="168" fill="#325669" font-family="sans-serif" font-size="20">Engenharia de Software · Automação de rotinas fiscais</text>
+  <text x="42" y="168" fill="#325669" font-family="sans-serif" font-size="20">Engenharia de Software · Ciências Contábeis</text>
   <path d="M42 193H410" stroke="#87BACB" />
   <path d="M42 193H157" stroke="#006D82" stroke-width="2" />
+  <g transform="translate(717 130) scale(.89) translate(-729 -132)">
   <circle cx="729" cy="132" r="93" fill="#DDEEF6" stroke="#87BACB" />
   <path d="M833.00 132.00L841.00 132.00 M835.08 145.97L840.04 146.62 M832.35 159.69L837.18 160.99 M827.86 172.95L832.47 174.86 M819.07 184.00L825.99 188.00 M813.89 197.14L817.86 200.18 M804.66 207.66L808.20 211.20 M794.14 216.89L797.18 220.86 M781.00 222.07L785.00 228.99 M769.95 230.86L771.86 235.47 M756.69 235.35L757.99 240.18 M742.97 238.08L743.62 243.04 M729.00 236.00L729.00 244.00 M715.03 238.08L714.38 243.04 M701.31 235.35L700.01 240.18 M688.05 230.86L686.14 235.47 M677.00 222.07L673.00 228.99 M663.86 216.89L660.82 220.86 M653.34 207.66L649.80 211.20 M644.11 197.14L640.14 200.18 M638.93 184.00L632.01 188.00 M630.14 172.95L625.53 174.86 M625.65 159.69L620.82 160.99 M622.92 145.97L617.96 146.62 M625.00 132.00L617.00 132.00 M622.92 118.03L617.96 117.38 M625.65 104.31L620.82 103.01 M630.14 91.05L625.53 89.14 M638.93 80.00L632.01 76.00 M644.11 66.86L640.14 63.82 M653.34 56.34L649.80 52.80 M663.86 47.11L660.82 43.14 M677.00 41.93L673.00 35.01 M688.05 33.14L686.14 28.53 M701.31 28.65L700.01 23.82 M715.03 25.92L714.38 20.96 M729.00 28.00L729.00 20.00 M742.97 25.92L743.62 20.96 M756.69 28.65L757.99 23.82 M769.95 33.14L771.86 28.53 M781.00 41.93L785.00 35.01 M794.14 47.11L797.18 43.14 M804.66 56.34L808.20 52.80 M813.89 66.86L817.86 63.82 M819.07 80.00L825.99 76.00 M827.86 91.05L832.47 89.14 M832.35 104.31L837.18 103.01 M835.08 118.03L840.04 117.38" fill="none" stroke="#87BACB" />
-  <circle cx="729" cy="132" r="83" fill="none" stroke="#006D82" stroke-width="2" stroke-dasharray="98 28 51 19 78 25" />
-  <circle cx="729" cy="132" r="70" fill="none" stroke="#87BACB" stroke-dasharray="3 4" />
+  <g transform="translate(729 132)"><g class="orbit"><g transform="translate(-729 -132)"><circle cx="729" cy="132" r="83" fill="none" stroke="#006D82" stroke-width="2" stroke-dasharray="98 28 51 19 78 25" /><circle cx="803" cy="170" r="4" fill="#8A4A09" /></g></g></g>
+  <g transform="translate(729 132)"><g class="orbit-inner"><g transform="translate(-729 -132)"><circle cx="729" cy="132" r="70" fill="none" stroke="#87BACB" stroke-dasharray="3 4" /></g></g></g>
   <circle cx="729" cy="132" r="54" fill="none" stroke="#006D82" stroke-width="1" />
   <path d="M729 47V21 M729 243V217 M644 132H615 M843 132H814 M671 74L655 58 M787 190L803 206" stroke="#87BACB" fill="none" />
   <path d="M714 116L697 132L714 148 M744 116L761 132L744 148 M736 111L722 153" fill="none" stroke="#006D82" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
-  <circle cx="803" cy="170" r="4" fill="#8A4A09" />
+  
+  </g>
 </svg>
