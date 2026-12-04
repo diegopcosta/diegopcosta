@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="90" viewBox="0 0 490 90" role="img" aria-labelledby="title">
+  <title id="title">Aprendizado contínuo</title>
+  <style>
+    .fill { transform: scaleX(.08); animation: loading 3.8s linear infinite; }
+    @keyframes loading {
+      0% { transform: scaleX(.08); opacity: .85; }
+      78%, 90% { transform: scaleX(1); opacity: 1; }
+      100% { transform: scaleX(1); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .fill { animation: none; transform: scaleX(.68); opacity: 1; }
+    }
+  </style>
+  <path d="M13 1H477L489 13V77L477 89H13L1 77V13Z" fill="#0B1A24" stroke="#245264"/>
+  <path d="M1 27V13L13 1H69 M421 89H477L489 77V63" fill="none" stroke="#62DEEF" stroke-width="1.5"/>
+  <rect x="24" y="24" width="6" height="6" rx="1" fill="#FFD29A"/>
+  <text x="40" y="34" fill="#E1F2F9" font-family="monospace" font-size="21">Aprendizado contínuo</text>
+  <rect x="24" y="53" width="442" height="13" rx="4" fill="#193746"/>
+  <g transform="translate(24 53)">
+    <rect class="fill" width="442" height="13" rx="4" fill="#62DEEF"/>
+  </g>
+  <path d="M79 53V66 M134 53V66 M189 53V66 M245 53V66 M300 53V66 M355 53V66 M410 53V66" stroke="#0B1A24" stroke-width="2"/>
+</svg>
