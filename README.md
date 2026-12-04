@@ -1,9 +1,9 @@
 <!-- Para personalizar: o texto e os links ficam neste arquivo. Os banners e cartões ficam em assets/. -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/capa-escura.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/capa-clara.svg">
-    <img src="assets/capa-escura.svg" width="100%" alt="Diego de Paula Costa. Engenharia de Software e desenvolvimento back-end.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/capa-escura.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/capa-clara.svg">
+  <img src="assets/capa-escura.svg" width="100%" alt="Diego de Paula Costa. Desenvolvimento Full Stack. Engenharia de Software e Ciências Contábeis.">
   </picture>
 </p>
 
