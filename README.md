@@ -14,9 +14,26 @@
 
 <p align="center"><em>“That’s what I do. I fix stuff.”</em> — Tony Stark</p>
 
+
 ## Sobre mim
 
-Curso Engenharia de Software e estou fazendo a transição da área tributária para o desenvolvimento back-end. No meu trabalho, desenvolvo aplicações em JavaScript para processar arquivos do SPED Fiscal, da EFD-Contribuições e da ECD. Gosto de entender a regra de negócio antes de transformá-la em código.
+<table>
+<tr>
+<td width="56%" valign="top">
+<p align="justify">Hoje curso Engenharia de Software na Estácio. Antes de seguir por esse caminho, estudei Ciências Contábeis, uma área que ainda faz parte do meu dia a dia. Nos estudos de desenvolvimento full stack, pude experimentar desde a criação de interfaces até a construção de APIs. Foi nesse percurso que decidi me aprofundar em back-end.</p>
+<p align="justify">No meu trabalho na área tributária, recebo informações de diferentes fontes e em formatos como CSV, TXT e XML. Parte da minha rotina é organizar esses dados, cruzar as informações e estruturar bases que façam sentido para a análise. Para isso, uso Excel, Power Query e Power BI e, quando uma tarefa se repete, busco formas de automatizá-la.</p>
+<p align="justify">Venho aprofundando meus conhecimentos em Node.js e TypeScript, principalmente na construção de APIs e na integração com bancos de dados. Quero levar para o desenvolvimento de software algo que já faz parte da minha forma de trabalhar: entender o problema, organizar as informações e pensar em como tornar o processo mais simples.</p>
+</td>
+<td width="44%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/aprendizado-escuro.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/aprendizado-claro.svg">
+  <img src="assets/aprendizado-escuro.svg" width="100%" alt="Foco em desenvolvimento back-end. Stack: JavaScript, TypeScript e Node.js. Praticando APIs REST e integração com bancos de dados. Explorando Ruby on Rails. Disponível para oportunidades.">
+</picture>
+</td>
+</tr>
+</table>
+
 
 ## Tecnologias
 
